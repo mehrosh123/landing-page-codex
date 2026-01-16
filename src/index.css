@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Figma Fonts */
+  --font-sans: "Inter", sans-serif;
+  
+  /* Aapki 64px Shadow Utility */
+  --shadow-figma: 0px 4px 64px 0px rgba(0, 0, 0, 0.25);
+}
+
+@utility shadow-figma {
+  box-shadow: var(--shadow-figma);
+}
